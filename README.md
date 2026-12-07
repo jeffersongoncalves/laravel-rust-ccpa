@@ -2,6 +2,10 @@
 
 # Laravel Rust CCPA
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-ccpa?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-ccpa/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-ccpa/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-ccpa/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-ccpa?style=flat-square)](LICENSE.md)
+
 CCPA/CPRA (California Consumer Privacy Act) core for [Laravel for Rust](https://laravel.com/rust): personal and sensitive personal information (Cal. Civ. Code §1798.140(v) and (ae)), the statutory categories of personal information ((v)(1)(A)-(K)) and whether a column is sold or shared, typed on each column, on top of the [laravel-rust-privacy](https://github.com/jeffersongoncalves/laravel-rust-privacy) engine (inventory, export, anonymization, retention, audit log, consent ledger, k-anonymity).
 
 Rust port of [jeffersongoncalves/laravel-ccpa](https://github.com/jeffersongoncalves/laravel-ccpa).
