@@ -18,7 +18,7 @@ Rust port of [jeffersongoncalves/laravel-ccpa](https://github.com/jeffersongonca
 
 ```toml
 [dependencies]
-laravel-rust-ccpa = { git = "https://github.com/jeffersongoncalves/laravel-rust-ccpa" }
+laravel-rust-ccpa = "0.1"
 ```
 
 Register `CcpaServiceProvider` instead of `PrivacyServiceProvider`: it is the same provider (models, purposes, the `privacy_*` migrations and `privacy:*` commands), keyed with `CCPA_HASH_KEY`.
